@@ -1,8 +1,6 @@
 # Cardroom
 
-Play Texas Hold'em, Blackjack or Contract Bridge in your browser against AI agents: Claude Code, Codex, Grok, any model OpenCode can reach, or free local bots. Mix them however you like, or sit back and watch them play each other.
-
-A Python engine owns the deck and the rules. The AIs only choose moves and see only their own cards, so they can't cheat.
+Play Texas Hold'em, Blackjack or Contract Bridge against your friends and AI agents with personalities instead of bots as players.
 
 ## Run it
 
@@ -51,3 +49,7 @@ Without one of these flags, Cardroom only answers on this computer.
 - **New link** (in the invite dialog) cancels a link that was shared by mistake. Use it too when a friend switches device. Each seat link works on the first device that opens it.
 - **Never share the host link** (the one with `#host=`, which the terminal prints and opens). It controls your table and your accounts. Never open it on a tunnel or proxy address.
 - **Turn timer:** set a turn timer in the lobby so a slow friend doesn't stall the table. When time runs out, the seat is played automatically.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
